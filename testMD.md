@@ -31,7 +31,7 @@ yo unity-project
 
 ### Test md with images
 
-![direct path](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/master/Documentation/Development/images/sampleImage.png)
+![direct path](https://github.com/gyanendushekhar/DocfxTest/blob/master/Documentation/Development/images/sampleImage.png)
 
 ### Create Token
 
